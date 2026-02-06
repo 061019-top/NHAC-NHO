@@ -1,0 +1,7 @@
+{
+  "name": "Nhắc nhở",
+  "description": "Ứng dụng nhắc nhở thông minh PWA với tính năng ghi âm và giao diện Dark Mode hiện đại.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
